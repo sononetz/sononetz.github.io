@@ -121,3 +121,15 @@ footer.site a:hover { color: #ffb4a3; }
   .gallery img { height: 180px; }
   section { padding: 56px 0; }
 }
+
+.btn.outline { border: 2px solid var(--navy); color: var(--navy); margin-left: 10px; padding: 11px 22px; }
+.btn.outline:hover { background: var(--navy); color: var(--white); }
+.steps { counter-reset: step; list-style: none; padding: 0; margin: 0 0 30px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.steps li { counter-increment: step; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 22px 22px 66px; position: relative; color: var(--navy-soft); }
+.steps li::before { content: counter(step); position: absolute; left: 20px; top: 20px; width: 32px; height: 32px; border-radius: 50%; background: var(--coral); color: var(--white); font-weight: 700; display: flex; align-items: center; justify-content: center; }
+.steps li strong { color: var(--navy); display: block; }
+.note { font-size: 14px; color: var(--navy-soft); margin-top: 18px; }
+@media (max-width: 760px) {
+  .steps { grid-template-columns: 1fr; }
+  .btn.outline { margin: 12px 0 0; }
+}
