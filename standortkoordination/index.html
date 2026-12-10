@@ -40,6 +40,9 @@
   .traeger p { margin: 0; }
   @media (max-width: 900px) { .karte { grid-template-columns: 1fr; gap: 28px; } .karte svg { max-width: 420px; margin: 0 auto; } }
   @media (max-width: 560px) { .traeger { grid-template-columns: 1fr; } .stand { font-size: 36px; } }
+.btn.big { font-size: 20px; padding: 17px 34px; box-shadow: 0 6px 18px rgba(232,91,64,0.35); }
+.bewerben-fix { position: fixed; right: 18px; bottom: 18px; z-index: 50; font-size: 17px; padding: 14px 24px; box-shadow: 0 6px 20px rgba(21,42,75,0.35); }
+@media (max-width: 640px) { .bewerben-fix { left: 16px; right: 16px; text-align: center; } footer.site { padding-bottom: 96px; } }
 </style>
 </head>
 <body>
@@ -51,6 +54,7 @@
       <a href="../#netzwerk">Netzwerk</a>
       <a href="../#veranstaltungen">Termine</a>
       <a href="../kongress-2028/">Kongress 2028</a>
+      <a class="active" href="./">Standortleitung</a>
       <a href="../#mitmachen">Mitmachen</a>
     </nav>
   </div>
@@ -62,7 +66,7 @@
     <span class="eyebrow">NKLM 2.1: Ist und Soll</span>
     <h1>Werdet Standortleitung an eurer Fakultät.</h1>
     <p>Der NKLM 2.1 beschreibt, was Medizinstudierende in der Sonografie können sollen. Wie das an den Fakultäten tatsächlich unterrichtet wird, weiß bisher niemand genau. Das wollen wir ändern und daraus die Lehre von morgen gestalten. Dafür suchen wir an jeder Fakultät eine Standortleitung.</p>
-    <a class="btn primary" href="#melden">Jetzt bewerben</a>
+    <a class="btn primary big" href="https://limesurvey.uni-wh.de/index.php/476278?lang=de" target="_blank" rel="noopener">Jetzt bewerben</a>
     <a class="btn ghost" href="#karte">Welche Fakultäten sind noch offen?</a>
   </div>
 </div>
@@ -138,9 +142,9 @@
     <h2>Eure Fakultät ist noch offen?</h2>
     <p class="lead">Dann bewerbt euch. Das Formular dauert etwa fünf Minuten. Ihr könnt es auch nutzen, wenn ihr jemanden an eurer Fakultät kennt, der besser passt, oder wenn ihr erst einmal mehr erfahren möchtet. Gibt es mehrere Bewerbungen pro Fakultät, entscheiden wir nach Motivation, Erreichbarkeit von April bis Juli 2027 und Vernetzung vor Ort. Wir melden uns voraussichtlich ab Mitte Januar 2027.</p>
     <!-- FORMULAR-LINK: Sobald die Umfrage freigeschaltet ist, hier den Link eintragen und target="_blank" rel="noopener" ergänzen -->
-    <a class="btn primary" href="https://limesurvey.uni-wh.de/index.php/476278?lang=de" target="_blank" rel="noopener">Zum Formular</a>
+    <a class="btn primary big" href="https://limesurvey.uni-wh.de/index.php/476278?lang=de" target="_blank" rel="noopener">Jetzt bewerben</a>
     <a class="btn outline" href="mailto:kontakt@sononetz.de?subject=Standortleitung%20NKLM">Lieber per Mail</a>
-    <p class="note">Das Formular läuft über den Befragungsserver der Universität Witten/Herdecke und öffnet sich in einem neuen Tab. Was mit euren Angaben passiert, steht direkt am Anfang des Formulars.</p>
+    <p class="note">Der Knopf führt direkt zum Bewerbungsformular. Es läuft über den Befragungsserver der Universität Witten/Herdecke und öffnet sich in einem neuen Tab. Was mit euren Angaben passiert, steht direkt am Anfang des Formulars.</p>
     <div class="traeger">
       <img src="../assets/img/sononetz-logo.png" alt="Sononetz">
       <p>Ein Forschungsvorhaben des Lehrstuhls für Allgemeinmedizin I und Interprofessionelle Versorgung der Universität Witten/Herdecke (Prof. Dr. med. Klaus Weckbecker). Projektleitung: Prof. Dr. med. Mario Iasevoli. Studienleitung: Severin Pfeil. Unterstützt vom Arbeitskreis Hausärztliche Versorgung der DEGUM und vom Sononetz.</p>
@@ -189,5 +193,6 @@
   document.getElementById("stand").textContent = steht.length + " von " + L.length;
 })();
 </script>
+<a class="btn primary bewerben-fix" href="https://limesurvey.uni-wh.de/index.php/476278?lang=de" target="_blank" rel="noopener">Jetzt bewerben</a>
 </body>
 </html>
