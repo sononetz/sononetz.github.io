@@ -43,6 +43,8 @@
 .btn.big { font-size: 20px; padding: 17px 34px; box-shadow: 0 6px 18px rgba(232,91,64,0.35); }
 .bewerben-fix { position: fixed; right: 18px; bottom: 18px; z-index: 50; font-size: 17px; padding: 14px 24px; box-shadow: 0 6px 20px rgba(21,42,75,0.35); }
 @media (max-width: 640px) { .bewerben-fix { left: 16px; right: 16px; text-align: center; } footer.site { padding-bottom: 96px; } }
+.grid3.grid4 { grid-template-columns: repeat(2, 1fr); }
+@media (max-width: 760px) { .grid3.grid4 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -102,7 +104,8 @@
   <div class="wrap">
     <span class="eyebrow">Was ihr davon habt</span>
     <h2>Warum mitmachen?</h2>
-    <div class="grid3">
+    <div class="grid3 grid4">
+      <div class="card"><div class="dot"></div><h3>Einordnung eurer Lehre</h3><p>Ihr bekommt einen Standortbericht: Wo steht die Ultraschalllehre an eurer Fakultät im bundesweiten Vergleich, und wo im Verhältnis zum NKLM 2.1?</p></div>
       <div class="card"><div class="dot"></div><h3>Die Lehre von morgen mitgestalten</h3><p>Ihr helft zu zeigen, wo die Ultraschalllehre heute steht und was es braucht, damit Ist und Soll zusammenkommen. Daraus sollen Ideen für ein künftiges Curriculum entstehen.</p></div>
       <div class="card"><div class="dot"></div><h3>Netzwerk</h3><p>Ihr lernt Lehrende und Tutor*innen aus ganz Deutschland kennen und seid Teil des Sononetz.</p></div>
       <div class="card"><div class="dot"></div><h3>Nennung in der Studiengruppe</h3><p>Wer substanziell mitarbeitet und einverstanden ist, wird nach den Kriterien des ICMJE in der Studiengruppe der Veröffentlichung genannt.</p></div>
