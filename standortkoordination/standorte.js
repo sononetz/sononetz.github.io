@@ -12,7 +12,7 @@
   - lat und lon sind die Koordinaten für den Punkt auf der Karte und bleiben, wie sie sind.
 */
 window.STANDORTE = [
-  { name: "Aachen",             lat: 50.776, lon: 6.084,  status: "bewerbung" },
+  { name: "Aachen",             lat: 50.776, lon: 6.084,  status: "gesucht" },
   { name: "Augsburg",           lat: 48.371, lon: 10.898, status: "gesucht" },
   { name: "Berlin (Charité)",   lat: 52.526, lon: 13.377, status: "gesucht" },
   { name: "Berlin (MSB)",       lat: 52.630, lon: 13.500, status: "gesucht" },
